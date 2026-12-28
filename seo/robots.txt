@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://popbytestudio-ux.github.io/jeongminok-2027/sitemap.xml
