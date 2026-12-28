@@ -315,7 +315,7 @@
     return who + ' 2027 정미년 종합 점수는 ' + r.scores.overall + '점(' + gradeOf(r.scores.overall) + ')! ' +
       '가장 좋은 달은 ' + best + ', 조심할 달은 ' + r.cautionMonth.month + '월. ' +
       '용신은 ' + MR.ELEM_H[r.saju.yongElem] + ' ' + MR.ELEM_KO[r.saju.yongElem] + '입니다. ' +
-      '정통 사주명리로 30초 만에 무료로 확인해 보세요.';
+      '정통 사주명리 리포트로 30초 만에 무료로 확인해 보세요.';
   }
 
   function showToast(msg) {
@@ -398,7 +398,7 @@
 
     /* 3) 아이브로우 · 이름 */
     ctx.textAlign = 'left'; ctx.fillStyle = GOLD_L; ctx.font = '600 26px ' + sans; setLS('3px');
-    ctx.fillText('2027 정미년 신년운세 리포트', 92, 252); setLS('0px');
+    ctx.fillText('2027 정미년 정통 사주명리 리포트', 92, 252); setLS('0px');
     var titleName = (r.input.name ? r.input.name + '님' : '당신') + '의 2027년';
     ctx.fillStyle = IVORY; ctx.font = '600 64px ' + serif; ctx.fillText(titleName, 92, 344);
     var metaLine = '일간 ' + r.saju.dayStemHanja + ' ' + r.saju.dayStemKo + '(' + r.saju.dayElemKo + ') · ' + r.saju.zodiac.animal + '띠 ' + r.saju.zodiac.hanja + ' · 관심 분야 ' + FOCUS_LABEL[r.input.focus];
@@ -510,7 +510,7 @@
   function nativeShare() {
     var r = state.report;
     if (!r) return;
-    var url = shareUrl(), text = shareText(r), title = '정미록 — 2027 정미년 신년운세';
+    var url = shareUrl(), text = shareText(r), title = '정미록 — 2027 정미년 정통 사주명리 리포트';
     var canvas = $('share-canvas');
     function textFallback() {
       copyText(text + '\n' + url, function (ok) {
